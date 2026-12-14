@@ -1,0 +1,17 @@
+coluna_final,coluna_original,descricao,tipo,unidade,tratamento,faltantes
+id_resposta,ResponseId,Identificador público da resposta,Identificador inteiro,chave,Preservado para validar a unicidade e contar linguagens por respondente.,0
+perfil,MainBranch,Relação declarada com o desenvolvimento,Categórica nominal,categoria,Categorias originais. A opção de profissão define o subconjunto de profissionais.,0
+pais,Country,País de residência,Categórica nominal,país,Recorte por Country igual a Brazil.,0
+faixa_etaria,Age,Faixa etária declarada,Categórica ordinal,anos (faixa),"Categorias originais, incluindo a opção de recusa.",0
+situacao_profissional,Employment,Situações de trabalho e estudo declaradas,Multirresposta,opções,Opções originais em uma lista separada por ponto e vírgula.,0
+formacao,EdLevel,Maior nível de formação concluído,Categórica,nível,Rótulos traduzidos sem somar categorias. O grupo residual é Outra formação.,0
+atuacao,DevType,Principal tipo de ocupação,Categórica nominal,categoria,Categorias originais.,11
+modalidade,RemoteWork,Modalidade atual de trabalho,Categórica nominal,categoria,"Categorias traduzidas para Remota, Híbrida e Presencial.",159
+anos_codigo,YearsCode,"Tempo total de programação, incluindo formação",Quantitativa,anos,"Valor convertido para número. Faixas abertas representadas por 0,5 e 51.",6
+anos_codigo_profissional,YearsCodePro,"Tempo de programação profissional, excluindo formação",Quantitativa,anos,"Faixas abertas representadas por 0,5 e 51. Ver a sinalização de inconsistência.",122
+anos_trabalho,WorkExp,Anos de trabalho em geral,Quantitativa discreta,anos,Inteiro na escala de 0 a 50. Zero é aceito.,555
+remuneracao_anual_usd,ConvertedCompYearly,Remuneração anual total convertida pela pesquisa,Quantitativa,USD/ano,"Inclui salário, bônus e benefícios antes de deduções. Valores positivos preservados.",690
+linguagens,LanguageHaveWorkedWith,"Linguagens de programação, script e marcação usadas extensivamente no último ano",Multirresposta,opções,"Lista original com ponto e vírgula. Na análise, uma contagem por respondente e linguagem.",35
+satisfacao,JobSat,Satisfação com o papel atual de desenvolvedor profissional,Ordinal,pontos de 0 a 10,"Inteiro. Zero indica nada satisfeito e 10, extremamente satisfeito.",569
+inconsistencia_experiencia,YearsCodePro + YearsCode,Tempo profissional maior que o tempo total,Booleana,True/False,True identifica conflito observado. False inclui pares incompletos em que não se observou conflito.,0
+faixa_experiencia_profissional,YearsCodePro + YearsCode,Faixa de tempo de programação profissional,Categórica ordinal,anos (faixa),"Faixas 0 a <3, 3 a <6, 6 a <11, 11 ou mais. Vazia quando o tempo profissional falta ou há conflito.",138
