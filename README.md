@@ -2,6 +2,8 @@
 
 Projeto individual de **Kelvin Cristiano Marques de Lima** para a disciplina Análise e Ciência de Dados da Especialização em Ciência de Dados do Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte (IFRN), com o professor Plácido Antônio de Souza Neto. Atividade da Aula 13 e avaliação da Unidade 3.
 
+O notebook, os resultados e o histórico do projeto estão no GitHub. [Repositório do projeto](https://github.com/iKelvinDev/stackoverflow-survey-brasil).
+
 O objetivo é descrever o perfil dos respondentes residentes no Brasil e explorar as associações entre experiência, formação, modalidade de trabalho, remuneração e satisfação. A escolha do tema parte da formação e da experiência profissional do autor em desenvolvimento de software.
 
 ## Perguntas norteadoras
